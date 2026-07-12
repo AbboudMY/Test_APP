@@ -1,0 +1,38 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  background-color: rgb(14, 14, 20);
+  color: rgb(241, 241, 241);
+  place-items: center;
+  place-content: center;
+  box-sizing: border-box;
+  margin: 0px;
+  padding: 0px;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: 40px;
+}
+.app {
+}
+.team {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 8px;
+}
+.member {
+  background-color: rgb(50, 50, 73);
+  padding: 40px;
+  border-radius: 8px;
+}
+.abboud {
+  background-color: rgb(97, 97, 147);
+}
