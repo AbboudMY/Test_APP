@@ -8,7 +8,7 @@ body {
   height: 100vh;
   display: flex;
   background-color: rgb(14, 14, 20);
-  color: rgb(241, 241, 241);
+  color: rgb(99, 168, 72);
   place-items: center;
   place-content: center;
   box-sizing: border-box;
@@ -29,10 +29,10 @@ h1 {
   gap: 8px;
 }
 .member {
-  background-color: rgb(50, 50, 73);
+  background-color: rgb(151, 112, 83);
   padding: 40px;
   border-radius: 8px;
 }
 .abboud {
-  background-color: rgb(97, 97, 147);
+  background-color: rgb(70, 70, 173);
 }
